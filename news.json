@@ -1,13 +1,24 @@
 [
   {
+    "id": "aHR0cHM6Ly90YXNzLnJ1",
+    "title": "Умер актер из фильма \"Тегеран-43\" Александр Абрамов",
+    "description": "Ему было 75 лет",
+    "fullText": "Ему было 75 лет",
+    "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600",
+    "source": "ТАСС Спорт",
+    "category": "all",
+    "url": "https://tass.ru/kultura/28457305",
+    "time": "2026-12-27T08:52:44.000Z"
+  },
+  {
     "id": "aHR0cHM6Ly9kdGYucnUv",
-    "title": "Disney представила трейлер мини-сериала про кролика Освальда — «забытого» персонажа Уолта Диснея",
-    "description": "Все три эпизода выйдут 17 февраля 2027-го.",
-    "fullText": "Все три эпизода выйдут 17 февраля 2027-го.",
-    "image": "https://leonardo.osnova.io/02965db3-e8cb-5d5a-813c-d6124357c536/-/format/mp4/",
+    "title": "В Fortnite добавят облики героев «Властелина колец»",
+    "description": "По данным инсайдеров, скины появятся в игре в ночь на 28 декабря.",
+    "fullText": "По данным инсайдеров, скины появятся в игре в ночь на 28 декабря.",
+    "image": "https://leonardo.osnova.io/130adc2c-23b3-53a2-8e7f-494ee168717f/-/format/mp4/",
     "source": "DTF Киберспорт",
     "category": "cybersport",
-    "url": "https://dtf.ru/cinema/5496637-disney-predstavila-treyler-miniseriala-pro-osvalda?from=rss",
-    "time": "2026-12-25T15:59:15.000Z"
+    "url": "https://dtf.ru/games/5496865-obliki-geroev-vlastelinakolec-v-fortnite?from=rss",
+    "time": "2026-12-25T17:35:49.000Z"
   }
 ]
